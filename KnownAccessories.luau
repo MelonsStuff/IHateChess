@@ -452,4 +452,4 @@ C1 = CFrame.new(1.75, -1, 0, -1, 0, 0, 0, 1, 0, 0, 0, -1),
 Limb = "Torso", Group = "RightWing"
 },
 }
-return KnownAccessories
+return HatKnownAccessoriesDatabase
